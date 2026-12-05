@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-05 01:11",
+ "fetched_at": "2026-12-05 03:46",
  "ISM_manufacturing": {
   "value": 55.4,
   "report_month": "November 2026",
   "url": "https://www.prnewswire.com/news/institute-for-supply-management/",
   "matched": "Manufacturing PMI® at 55.4%; November 2026",
-  "fetched_at": "2026-12-05T01:11",
+  "fetched_at": "2026-12-05T03:46",
   "note": "PR Newswire 폴백"
  },
  "ISM_services": {
@@ -13,7 +13,7 @@
   "report_month": "November 2026",
   "url": "https://www.prnewswire.com/news/institute-for-supply-management/",
   "matched": "Services PMI® at 55.8%; November 2026",
-  "fetched_at": "2026-12-05T01:11",
+  "fetched_at": "2026-12-05T03:46",
   "note": "PR Newswire 폴백"
  },
  "BOK_base_rate": {
@@ -21,7 +21,7 @@
   "decided_on": "2026-11-26",
   "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
   "matched": "2026 11월 26일 3.25",
-  "fetched_at": "2026-12-05T01:11"
+  "fetched_at": "2026-12-05T03:46"
  },
  "FactSet_EPS_surprise_pct": {
   "value": null,

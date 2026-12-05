@@ -2,14 +2,14 @@
  "program": "us-sector-strength",
  "program_version": "0.1",
  "version": "0.1",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "freshness": {
-  "as_of_weekday": "목",
-  "as_of_is_friday": false,
-  "as_of_age_days": 2,
+  "as_of_weekday": "금",
+  "as_of_is_friday": true,
+  "as_of_age_days": 1,
   "rule": "as_of_age_days가 8 이상이면 그 주 수집이 빠진 것이다 — 결측으로 다룬다"
  },
- "generated_at": "2026-12-05T10:13:33+09:00",
+ "generated_at": "2026-12-05T12:47:06+09:00",
  "benchmark": "QQQ",
  "calc": {
   "rs_window_weeks": 26,
@@ -32,7 +32,7 @@
    "grade": "A-",
    "url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
    "as_of": null,
-   "fetched_at": "2026-12-05T01:12Z"
+   "fetched_at": "2026-12-05T03:46Z"
   }
  ],
  "missing": [],
@@ -43,16 +43,16 @@
    "ticker": "SMH",
    "group": "nasdaq_sub",
    "ticker_used": "SMH",
-   "as_of": "2026-12-03",
-   "rs_ratio": 0.8881,
-   "rs_chg_4w": 0.0085,
-   "rs_momentum": 0.96,
-   "quadrant": "improving",
-   "weeks_in_quadrant": 1,
-   "quadrant_changed": true,
-   "rs_dd_from_26w_high": -21.83,
+   "as_of": "2026-12-04",
+   "rs_ratio": 0.858,
+   "rs_chg_4w": -0.0216,
+   "rs_momentum": -2.46,
+   "quadrant": "lagging",
+   "weeks_in_quadrant": 9,
+   "quadrant_changed": false,
+   "rs_dd_from_26w_high": -24.56,
    "rs_dd_15": true,
-   "rs_up_from_26w_low": 6.16,
+   "rs_up_from_26w_low": 2.44,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -69,7 +69,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0131,
@@ -84,7 +84,7 @@
      0.8936,
      0.8265,
      0.8554,
-     0.8881
+     0.858
     ],
     "quadrant": [
      "weakening",
@@ -99,7 +99,7 @@
      "lagging",
      "lagging",
      "lagging",
-     "improving"
+     "lagging"
     ]
    }
   },
@@ -108,16 +108,16 @@
    "ticker": "IGV",
    "group": "nasdaq_sub",
    "ticker_used": "IGV",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0719,
-   "rs_chg_4w": -0.0095,
-   "rs_momentum": -0.88,
-   "quadrant": "weakening",
-   "weeks_in_quadrant": 5,
-   "quadrant_changed": false,
-   "rs_dd_from_26w_high": -3.11,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.086,
+   "rs_chg_4w": 0.0047,
+   "rs_momentum": 0.43,
+   "quadrant": "leading",
+   "weeks_in_quadrant": 1,
+   "quadrant_changed": true,
+   "rs_dd_from_26w_high": -1.77,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 26.19,
+   "rs_up_from_26w_low": 27.93,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -134,7 +134,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0581,
@@ -149,7 +149,7 @@
      1.0623,
      1.0696,
      1.0602,
-     1.0719
+     1.086
     ],
     "quadrant": [
      "weakening",
@@ -164,7 +164,7 @@
      "weakening",
      "weakening",
      "weakening",
-     "weakening"
+     "leading"
     ]
    }
   },
@@ -173,16 +173,16 @@
    "ticker": "XBI",
    "group": "nasdaq_sub",
    "ticker_used": "XBI",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.1197,
-   "rs_chg_4w": 0.0196,
-   "rs_momentum": 1.78,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1479,
+   "rs_chg_4w": 0.0478,
+   "rs_momentum": 4.34,
    "quadrant": "leading",
    "weeks_in_quadrant": 7,
    "quadrant_changed": false,
    "rs_dd_from_26w_high": 0.0,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 31.89,
+   "rs_up_from_26w_low": 35.36,
    "rs_up_30": true,
    "weeks_used": 236,
    "history_13w": {
@@ -199,7 +199,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0485,
@@ -214,7 +214,7 @@
      1.043,
      1.0761,
      1.1255,
-     1.1197
+     1.1479
     ],
     "quadrant": [
      "leading",
@@ -238,16 +238,16 @@
    "ticker": "XLK",
    "group": "gics",
    "ticker_used": "XLK",
-   "as_of": "2026-12-03",
-   "rs_ratio": 0.9675,
-   "rs_chg_4w": -0.0062,
-   "rs_momentum": -0.64,
+   "as_of": "2026-12-04",
+   "rs_ratio": 0.9568,
+   "rs_chg_4w": -0.0169,
+   "rs_momentum": -1.74,
    "quadrant": "lagging",
    "weeks_in_quadrant": 5,
    "quadrant_changed": false,
-   "rs_dd_from_26w_high": -6.74,
+   "rs_dd_from_26w_high": -7.81,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 1.5,
+   "rs_up_from_26w_low": 0.34,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -264,7 +264,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0479,
@@ -279,7 +279,7 @@
      0.9709,
      0.9503,
      0.9564,
-     0.9675
+     0.9568
     ],
     "quadrant": [
      "weakening",
@@ -303,16 +303,16 @@
    "ticker": "XLV",
    "group": "gics",
    "ticker_used": "XLV",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.1228,
-   "rs_chg_4w": -0.0993,
-   "rs_momentum": -8.13,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1692,
+   "rs_chg_4w": -0.053,
+   "rs_momentum": -4.33,
    "quadrant": "weakening",
    "weeks_in_quadrant": 1,
    "quadrant_changed": true,
-   "rs_dd_from_26w_high": -6.78,
+   "rs_dd_from_26w_high": -2.75,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 35.43,
+   "rs_up_from_26w_low": 41.29,
    "rs_up_30": true,
    "weeks_used": 236,
    "history_13w": {
@@ -329,7 +329,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0206,
@@ -344,7 +344,7 @@
      1.1905,
      1.2315,
      1.1805,
-     1.1228
+     1.1692
     ],
     "quadrant": [
      "leading",
@@ -368,16 +368,16 @@
    "ticker": "XLF",
    "group": "gics",
    "ticker_used": "XLF",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.057,
-   "rs_chg_4w": -0.0697,
-   "rs_momentum": -6.19,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.0817,
+   "rs_chg_4w": -0.045,
+   "rs_momentum": -3.99,
    "quadrant": "weakening",
    "weeks_in_quadrant": 1,
    "quadrant_changed": true,
-   "rs_dd_from_26w_high": -6.11,
+   "rs_dd_from_26w_high": -3.82,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 18.0,
+   "rs_up_from_26w_low": 20.88,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -394,7 +394,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0233,
@@ -409,7 +409,7 @@
      1.1082,
      1.1416,
      1.1078,
-     1.057
+     1.0817
     ],
     "quadrant": [
      "leading",
@@ -433,16 +433,16 @@
    "ticker": "XLY",
    "group": "gics",
    "ticker_used": "XLY",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0957,
-   "rs_chg_4w": -0.0153,
-   "rs_momentum": -1.38,
-   "quadrant": "weakening",
-   "weeks_in_quadrant": 1,
-   "quadrant_changed": true,
-   "rs_dd_from_26w_high": -2.79,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1168,
+   "rs_chg_4w": 0.0058,
+   "rs_momentum": 0.53,
+   "quadrant": "leading",
+   "weeks_in_quadrant": 6,
+   "quadrant_changed": false,
+   "rs_dd_from_26w_high": -0.83,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 22.39,
+   "rs_up_from_26w_low": 24.86,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -459,7 +459,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9373,
@@ -474,7 +474,7 @@
      1.0908,
      1.1373,
      1.1284,
-     1.0957
+     1.1168
     ],
     "quadrant": [
      "improving",
@@ -489,7 +489,7 @@
      "leading",
      "leading",
      "leading",
-     "weakening"
+     "leading"
     ]
    }
   },
@@ -498,16 +498,16 @@
    "ticker": "XLC",
    "group": "gics",
    "ticker_used": "XLC",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0447,
-   "rs_chg_4w": 0.0087,
-   "rs_momentum": 0.84,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.0662,
+   "rs_chg_4w": 0.0302,
+   "rs_momentum": 2.92,
    "quadrant": "leading",
    "weeks_in_quadrant": 5,
    "quadrant_changed": false,
-   "rs_dd_from_26w_high": -2.11,
+   "rs_dd_from_26w_high": -0.01,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 11.7,
+   "rs_up_from_26w_low": 14.1,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -524,7 +524,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9615,
@@ -539,7 +539,7 @@
      1.0377,
      1.0661,
      1.0682,
-     1.0447
+     1.0662
     ],
     "quadrant": [
      "improving",
@@ -563,16 +563,16 @@
    "ticker": "XLI",
    "group": "gics",
    "ticker_used": "XLI",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0378,
-   "rs_chg_4w": 0.0252,
-   "rs_momentum": 2.49,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.055,
+   "rs_chg_4w": 0.0424,
+   "rs_momentum": 4.19,
    "quadrant": "leading",
    "weeks_in_quadrant": 5,
    "quadrant_changed": false,
-   "rs_dd_from_26w_high": -3.82,
+   "rs_dd_from_26w_high": -2.16,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 13.78,
+   "rs_up_from_26w_low": 15.75,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -589,7 +589,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9438,
@@ -604,7 +604,7 @@
      1.0128,
      1.0455,
      1.0313,
-     1.0378
+     1.055
     ],
     "quadrant": [
      "lagging",
@@ -628,17 +628,17 @@
    "ticker": "XLP",
    "group": "gics",
    "ticker_used": "XLP",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.1167,
-   "rs_chg_4w": -0.0438,
-   "rs_momentum": -3.77,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1566,
+   "rs_chg_4w": -0.0039,
+   "rs_momentum": -0.33,
    "quadrant": "weakening",
    "weeks_in_quadrant": 1,
    "quadrant_changed": true,
-   "rs_dd_from_26w_high": -8.24,
+   "rs_dd_from_26w_high": -4.8,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 26.99,
-   "rs_up_30": false,
+   "rs_up_from_26w_low": 31.74,
+   "rs_up_30": true,
    "weeks_used": 236,
    "history_13w": {
     "week": [
@@ -654,7 +654,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9542,
@@ -669,7 +669,7 @@
      1.1415,
      1.2367,
      1.1725,
-     1.1167
+     1.1566
     ],
     "quadrant": [
      "improving",
@@ -693,16 +693,16 @@
    "ticker": "XLE",
    "group": "gics",
    "ticker_used": "XLE",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0725,
-   "rs_chg_4w": -0.0354,
-   "rs_momentum": -3.19,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1017,
+   "rs_chg_4w": -0.0062,
+   "rs_momentum": -0.56,
    "quadrant": "weakening",
    "weeks_in_quadrant": 4,
    "quadrant_changed": false,
-   "rs_dd_from_26w_high": -7.82,
+   "rs_dd_from_26w_high": -5.2,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 30.17,
+   "rs_up_from_26w_low": 33.87,
    "rs_up_30": true,
    "weeks_used": 236,
    "history_13w": {
@@ -719,7 +719,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      1.0684,
@@ -734,7 +734,7 @@
      1.1207,
      1.1574,
      1.093,
-     1.0725
+     1.1017
     ],
     "quadrant": [
      "leading",
@@ -758,16 +758,16 @@
    "ticker": "XLU",
    "group": "gics",
    "ticker_used": "XLU",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0794,
-   "rs_chg_4w": -0.0045,
-   "rs_momentum": -0.42,
-   "quadrant": "weakening",
-   "weeks_in_quadrant": 1,
-   "quadrant_changed": true,
-   "rs_dd_from_26w_high": -5.32,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1017,
+   "rs_chg_4w": 0.0178,
+   "rs_momentum": 1.64,
+   "quadrant": "leading",
+   "weeks_in_quadrant": 6,
+   "quadrant_changed": false,
+   "rs_dd_from_26w_high": -3.28,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 25.17,
+   "rs_up_from_26w_low": 27.88,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -784,7 +784,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9067,
@@ -799,7 +799,7 @@
      1.0656,
      1.1487,
      1.0944,
-     1.0794
+     1.1017
     ],
     "quadrant": [
      "improving",
@@ -814,7 +814,7 @@
      "leading",
      "leading",
      "leading",
-     "weakening"
+     "leading"
     ]
    }
   },
@@ -823,16 +823,16 @@
    "ticker": "XLRE",
    "group": "gics",
    "ticker_used": "XLRE",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0521,
-   "rs_chg_4w": -0.046,
-   "rs_momentum": -4.19,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.0905,
+   "rs_chg_4w": -0.0075,
+   "rs_momentum": -0.69,
    "quadrant": "weakening",
    "weeks_in_quadrant": 1,
    "quadrant_changed": true,
-   "rs_dd_from_26w_high": -6.43,
+   "rs_dd_from_26w_high": -2.86,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 19.93,
+   "rs_up_from_26w_low": 24.51,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -849,7 +849,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9497,
@@ -864,7 +864,7 @@
      1.065,
      1.1327,
      1.0944,
-     1.0521
+     1.0905
     ],
     "quadrant": [
      "improving",
@@ -888,16 +888,16 @@
    "ticker": "XLB",
    "group": "gics",
    "ticker_used": "XLB",
-   "as_of": "2026-12-03",
-   "rs_ratio": 1.0656,
-   "rs_chg_4w": -0.0405,
-   "rs_momentum": -3.66,
+   "as_of": "2026-12-04",
+   "rs_ratio": 1.1011,
+   "rs_chg_4w": -0.005,
+   "rs_momentum": -0.45,
    "quadrant": "weakening",
    "weeks_in_quadrant": 1,
    "quadrant_changed": true,
-   "rs_dd_from_26w_high": -3.06,
+   "rs_dd_from_26w_high": 0.0,
    "rs_dd_15": false,
-   "rs_up_from_26w_low": 19.14,
+   "rs_up_from_26w_low": 23.29,
    "rs_up_30": false,
    "weeks_used": 236,
    "history_13w": {
@@ -914,7 +914,7 @@
      "2026-11-13",
      "2026-11-20",
      "2026-11-27",
-     "2026-12-03"
+     "2026-12-04"
     ],
     "rs_ratio": [
      0.9539,
@@ -929,7 +929,7 @@
      1.0695,
      1.1003,
      1.1028,
-     1.0656
+     1.1011
     ],
     "quadrant": [
      "improving",
@@ -958,7 +958,7 @@
   "constituents_source": "nasdaq_api",
   "constituents_grade": "A-",
   "constituents_as_of": null,
-  "constituents_fetched_at": "2026-12-05T01:12Z",
+  "constituents_fetched_at": "2026-12-05T03:46Z",
   "constituents_url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
   "constituents_tickers": [
    "AAPL",
@@ -1063,11 +1063,11 @@
    "WMT",
    "XEL"
   ],
-  "pct_above_sma200": 49.5,
-  "pct_above_sma200_4w_ago": 56.6,
-  "new_highs_5d": 10,
+  "pct_above_sma200": 47.5,
+  "pct_above_sma200_4w_ago": 43.4,
+  "new_highs_5d": 9,
   "new_lows_5d": 1,
-  "nh_nl_ratio": 10.0,
+  "nh_nl_ratio": 9.0,
   "n_52w_judged": 99,
   "price_fetch_errors": 0,
   "price_fetch_failed": [],
@@ -1077,19 +1077,17 @@
   ]
  },
  "regime": {
-  "dispersion": 0.0629,
-  "dispersion_pctile_2y": 43,
+  "dispersion": 0.0816,
+  "dispersion_pctile_2y": 77,
   "dispersion_history_weeks": 103,
   "dispersion_universe_n": 14
  },
  "events": {
   "quadrant_changes": [
-   "SMH",
+   "IGV",
    "XLV",
    "XLF",
-   "XLY",
    "XLP",
-   "XLU",
    "XLRE",
    "XLB"
   ],
@@ -1099,6 +1097,7 @@
   "rs_up_30": [
    "XBI",
    "XLV",
+   "XLP",
    "XLE"
   ]
  },
@@ -1128,8 +1127,7 @@
   "가격 필드는 adjclose — 배당 재투자 반영. Yahoo가 과거 수정종가를 소급 변경하면 과거 값이 바뀔 수 있다.",
   "보유 위성 섹터 태깅은 출처의 자체 섹터 분류를 GICS 11종 ETF에 대응시킨 것이고, 반도체·소프트웨어·바이오 하위섹터로는 매핑되지 않는다.",
   "이 파일은 관측 입력이다. 판정 규칙이 아니고 월간 10지표에 들어가지 않는다 (제안서 §3).",
-  "구성종목 목록 출처 폴백: invesco: 티커 0개 (열=None) 받은 내용 앞머리='<!--\\n* This file is created specifically to update\\n* lang attribute in html tag and\\n* data-language attribute body tag\\n*' → nasdaq_api(A-) 사용.",
-  "기준일 2026-12-03은 금요일이 아니라 그 주의 **마지막 거래일**이다. 휴장이거나 출처에 금요일 값이 아직 없으면 이렇게 된다 — 결측이 아니다. 신선도는 freshness.as_of_age_days로 본다(8일 이상이면 그 주 수집이 빠진 것)."
+  "구성종목 목록 출처 폴백: invesco: 티커 0개 (열=None) 받은 내용 앞머리='<!--\\n* This file is created specifically to update\\n* lang attribute in html tag and\\n* data-language attribute body tag\\n*' → nasdaq_api(A-) 사용."
  ],
  "lint_judgment_words": []
 }
